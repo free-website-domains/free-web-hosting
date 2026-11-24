@@ -7,7 +7,7 @@
 
 ## Top Recommended Hosting & Cloud Credits (2026)
 - **Hostinger**: Best budget web hosting (~$1.99-$2.99/mo) with a Free `.com`/`.net` Domain Name, 100 GB NVMe SSD, WordPress 1-click installer, and Free SSL (https://www.hostinger.com/)
-- **DigitalOcean**: $200 Free Cloud Credit (60 days) for Linux VPS Droplets, Managed Databases & Kubernetes + 3 Free Static Sites forever on App Platform (https://www.digitalocean.com/)
+- **DigitalOcean**: $200 Free Cloud Credit (60 days) for Linux VPS Droplets, Managed Databases & Kubernetes + 3 Free Static Sites forever on App Platform (https://m.do.co/c/860532109547)
 - **Cloudways**: $30 Free Credit / 3-Day Free Trial (No credit card required) for managed high-speed WordPress, PHP & Laravel cloud hosting (https://www.cloudways.com/)
 - **Namecheap**: Free `.me` site domain name for students via GitHub Education (`nc.me`) + $0.98/yr domains (`.xyz`, `.site`, `.online`) + Free WhoisGuard privacy & Dynamic DNS (https://www.namecheap.com/)
 

@@ -31,9 +31,11 @@ Legacy free hosts such as *000webhost*, *Freenom (.tk/.ml)*, *Heroku Free*, and 
 | Provider | Exclusive Offer / Free Tier | Storage & Bandwidth | Free Domain / SSL | Best Use Case | Claim Link |
 | :--- | :--- | :--- | :---: | :--- | :---: |
 | **Hostinger** | **Up to 80% OFF + Free `.com` Domain + 3 Months Free** *(~$1.99 to $2.99/mo)* | 100 GB NVMe SSD • Unlimited Bandwidth • Host up to 100 websites | **Free `.com` / `.net` Domain** (1 yr) + Unlimited Free SSL | Best all-in-one **free web hosting and domain** alternative for WordPress, portfolios & business sites | [**Claim Free Domain + Deal**](https://www.hostinger.com/) |
-| **DigitalOcean** | **$200 Free Cloud Credit** (valid for 60 days) + **3 Free Static Sites Forever** | Deploy NVMe Droplets (VPS), Managed Kubernetes, Postgres & App Platform | Free `.ondigitalocean.app` + Custom Domain SSL | Best for developers needing full root Linux VPS, Docker apps, or SaaS backends at $0 upfront | [**Get $200 Free Credit**](https://www.digitalocean.com/) |
+| **DigitalOcean** | **$200 Free Cloud Credit** (valid for 60 days) + **3 Free Static Sites Forever** | Deploy NVMe Droplets (VPS), Managed Kubernetes, Postgres & App Platform | Free `.ondigitalocean.app` + Custom Domain SSL | Best for developers needing full root Linux VPS, Docker apps, or SaaS backends at $0 upfront | [**Get $200 Free Credit**](https://m.do.co/c/860532109547) |
 | **Cloudways** | **$30 Free Hosting Credit / 3-Day Free Trial** *(No credit card required)* | Managed Cloud Servers on DigitalOcean, AWS & Google Cloud (NVMe + Redis) | Free Let's Encrypt SSL + Staging URLs + Free Migration | High-speed managed WordPress, WooCommerce, Laravel & PHP apps without sysadmin overhead | [**Start Free Cloud Trial**](https://www.cloudways.com/) |
 | **Namecheap** | **Free `.me` Site Domain Name** (Students) + **$0.98/yr Domains** (`.xyz`, `.site`, `.online`) | Free DNS Hosting, Free Email Forwarding, Free Dynamic DNS (DDNS) | **Free WhoisGuard Privacy Forever** + PositiveSSL Deals | Best registrar to grab a **free site domain name** (via GitHub Education) or ultra-cheap first-year TLDs | [**Check Free & $0.98 Domains**](https://www.namecheap.com/) |
+
+> **Disclosure:** Some links in the cloud credits and deals table above (such as DigitalOcean) are referral or partner links. If you sign up and spend on those platforms, this repository may receive hosting credits or a referral commission at no extra cost to you. All 100% free hosting and domain listings below are independent and included strictly on technical merit.
 
 ---
 
@@ -133,7 +135,7 @@ Always-Free cloud tiers and PaaS platforms run persistent backend servers (Node.
 | Cloud / PaaS Provider | Free Tier Compute Specs | Storage & Memory | Sleep / Spin-Down Policy | Supported Runtimes | Credit Card Verification? |
 | :--- | :--- | :--- | :--- | :--- | :---: |
 | [**Oracle Cloud Free Tier**](https://www.oracle.com/cloud/free/) | **Up to 4 ARM Ampere A1 Cores** + 2 AMD Micro VMs | **24 GB RAM** • **200 GB Block SSD** • 10 TB Egress/mo | **Never sleeps (24/7 VPS)** | Full Ubuntu / Debian / Rocky Linux Root SSH | Yes ($0 verification) |
-| [**DigitalOcean ($200 Credit)**](https://www.digitalocean.com/) | **Up to $200 in Droplets, K8s & DBs** (60 days) + 3 Static Apps | Configurable NVMe SSD & RAM | **Never sleeps (24/7 VPS)** | Any Linux OS, Docker, Node, Python, One-Click Apps | Yes (Promo activation) |
+| [**DigitalOcean ($200 Credit)**](https://m.do.co/c/860532109547) | **Up to $200 in Droplets, K8s & DBs** (60 days) + 3 Static Apps | Configurable NVMe SSD & RAM | **Never sleeps (24/7 VPS)** | Any Linux OS, Docker, Node, Python, One-Click Apps | Yes (Promo activation) |
 | [**Google Cloud (GCP) Free Tier**](https://cloud.google.com/free) | **1x `e2-micro` VM** (US regions) + **Cloud Run** (2M req/mo) | 1 GB RAM • 30 GB Standard Persistent Disk | VM runs 24/7 • Cloud Run scales to zero | Full Linux VM + Serverless Docker Containers | Yes ($0 verification) |
 | [**AWS Free Tier**](https://aws.amazon.com/free/) | **750 hrs/mo EC2 `t2.micro`/`t3.micro`** (12 mos) + **Lambda** (1M req/mo forever) | 1 GB RAM • 30 GB EBS SSD • 5 GB S3 | EC2 runs 24/7 for 12 months | Linux/Windows EC2, Docker, Serverless | Yes ($0 verification) |
 | [**Hugging Face Spaces**](https://huggingface.co/spaces) | **2 vCPU** (Unlimited public spaces) | **16 GB RAM** • 50 GB Ephemeral Disk | Sleeps after 48h inactivity (wakes on visit) | **Docker**, Python (FastAPI/Gradio/Streamlit), Node.js, Static | **No CC Required** |
@@ -263,7 +265,7 @@ Use these steps to launch a cached site with **100% free web hosting and a custo
 ### Step 2: Claim a Free Site Domain Name (Or Grab a $0.98 to Free `.com` Bundle)
 * **Option A (100% Free Developer Subdomain):** Fork [`is-a-dev/register`](https://github.com/is-a-dev/register) (or [`open-domains/register`](https://github.com/open-domains/register)), add `domains/yourname.json` pointing a `CNAME` record to `your-project.pages.dev`, and open a Pull Request. Once merged, your custom SSL certificate is issued automatically!
 * **Option B (100% Free Student `.me` / `.live` TLD):** If you have a school `.edu` email, activate the GitHub Student Developer Pack and claim a free `.me` domain at [**Namecheap (`nc.me`)**](https://nc.me/).
-* **Option C (Commercial `.com` Brand + WordPress):** If you need a real `.com` for SEO and business branding, grab [**Hostinger's Web Hosting + Free `.com` Domain bundle**](https://www.hostinger.com/) or deploy on [**DigitalOcean with the $200 Free Credit**](https://www.digitalocean.com/).
+* **Option C (Commercial `.com` Brand + WordPress):** If you need a real `.com` for SEO and business branding, grab [**Hostinger's Web Hosting + Free `.com` Domain bundle**](https://www.hostinger.com/) or deploy on [**DigitalOcean with the $200 Free Credit**](https://m.do.co/c/860532109547).
 
 ---
 
@@ -317,7 +319,7 @@ If you want simple **free homepage hosting** for a personal website, digital gar
 Yes. You can get a **free website hosted** with WordPress using **InfinityFree** (5 GB SSD + Softaculous 1-click installer), **20i Free Hosting**, **AwardSpace**, or **x10Hosting**. Alternatively, for high-traffic production WordPress sites without shared CPU throttling, you can deploy a free ARM Ubuntu instance on **Oracle Cloud Free Tier** or use the **$200 Free Credit on DigitalOcean** / **Cloudways Free Trial**.
 
 ### How do I keep a free website hosted 24/7 without sleeping?
-Static sites on **Cloudflare Pages**, **GitHub Pages**, **Vercel**, and **Netlify** never sleep and load in milliseconds from edge servers. For backend servers that must run 24/7 without cold starts, use **Oracle Cloud Always Free VMs**, **Google Cloud `e2-micro`**, **PythonAnywhere**, **Serv00**, or [**DigitalOcean ($200 Free Credit)**](https://www.digitalocean.com/).
+Static sites on **Cloudflare Pages**, **GitHub Pages**, **Vercel**, and **Netlify** never sleep and load in milliseconds from edge servers. For backend servers that must run 24/7 without cold starts, use **Oracle Cloud Always Free VMs**, **Google Cloud `e2-micro`**, **PythonAnywhere**, **Serv00**, or [**DigitalOcean ($200 Free Credit)**](https://m.do.co/c/860532109547).
 
 ---
 

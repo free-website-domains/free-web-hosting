@@ -31,7 +31,7 @@ Many creators spend months building content on a free subdomain (`myblog.rf.gd`,
 ### How to Avoid SEO Lock-In for $0 to $2/mo:
 - **For Static Sites & Portfolios ($0):** Host free on **Cloudflare Pages** or **GitHub Pages**, and attach either a GitOps subdomain you control (`is-a.dev`), an independent PSL domain (`nic.eu.org`), a free student `.me` domain via [**Namecheap (`nc.me`)**](https://www.namecheap.com/), or a $0.98 starter TLD.
 - **For WordPress, Blogs & Businesses (~$1.99/mo):** Choose [**Hostinger**](https://www.hostinger.com/), which includes a **free `.com` domain registration** (saving ~$12 to $15 immediately) plus NVMe SSD servers and free SSL.
-- **For SaaS Apps, APIs & High-Traffic WordPress ($0 Upfront):** Claim [**DigitalOcean's $200 Free Credit**](https://www.digitalocean.com/) for raw cloud servers, or test managed cloud speeds with [**Cloudways' Free Trial**](https://www.cloudways.com/).
+- **For SaaS Apps, APIs & High-Traffic WordPress ($0 Upfront):** Claim [**DigitalOcean's $200 Free Credit**](https://m.do.co/c/860532109547) for raw cloud servers, or test managed cloud speeds with [**Cloudways' Free Trial**](https://www.cloudways.com/).
 
 ---
 
@@ -42,7 +42,7 @@ Many creators spend months building content on a free subdomain (`myblog.rf.gd`,
 2. **Do you need PHP + MySQL for a free student/hobby test project?**
    Use **InfinityFree** (5 GB SSD, no ads) or **HelioHost** (Plesk). Read [Free WordPress & PHP Hosting Guide](./free-wordpress-and-php-mysql-hosting.md).
 3. **Are you building a Docker, Python, or Node.js backend?**
-   Use **Oracle Cloud Free Tier**, **Hugging Face Spaces**, or [**DigitalOcean $200 Free Credit**](https://www.digitalocean.com/). Read [Free Cloud VPS Guide](./free-cloud-vps-and-200-dollar-credits.md).
+   Use **Oracle Cloud Free Tier**, **Hugging Face Spaces**, or [**DigitalOcean $200 Free Credit**](https://m.do.co/c/860532109547). Read [Free Cloud VPS Guide](./free-cloud-vps-and-200-dollar-credits.md).
 4. **Are you launching a real brand, blog, agency site, or store?**
    Get [**Hostinger (Free `.com` Domain + Hosting Deal)**](https://www.hostinger.com/) or [**Cloudways Managed Cloud**](https://www.cloudways.com/).
 

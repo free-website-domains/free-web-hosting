@@ -3,7 +3,7 @@
   "repository": "https://github.com/free-website-domains/free-web-hosting",
   "affiliates": {
     "hostinger": "https://www.hostinger.com/",
-    "digitalocean": "https://www.digitalocean.com/",
+    "digitalocean": "https://m.do.co/c/860532109547",
     "cloudways": "https://www.cloudways.com/",
     "namecheap": "https://www.namecheap.com/"
   },
@@ -11,7 +11,13 @@
     {
       "name": "Hostinger",
       "category": "deals",
-      "stack": ["wordpress", "php", "mysql", "nodejs", "domain"],
+      "stack": [
+        "wordpress",
+        "php",
+        "mysql",
+        "nodejs",
+        "domain"
+      ],
       "free_offer": "Free .com/.net Domain (1 yr) + 3 Months Free + Up to 80% OFF (~$1.99/mo)",
       "storage": "100 GB NVMe SSD",
       "bandwidth": "Unlimited",
@@ -23,19 +29,33 @@
     {
       "name": "DigitalOcean",
       "category": "deals",
-      "stack": ["vps", "docker", "nodejs", "python", "go", "static", "postgres"],
+      "stack": [
+        "vps",
+        "docker",
+        "nodejs",
+        "python",
+        "go",
+        "static",
+        "postgres"
+      ],
       "free_offer": "$200 Free Cloud Credit (60 days) + 3 Free Static Sites Forever",
       "storage": "Configurable NVMe Droplets",
       "bandwidth": "1 TB - 10 TB+",
       "custom_domain": true,
       "free_ssl": true,
       "ads": false,
-      "url": "https://www.digitalocean.com/"
+      "url": "https://m.do.co/c/860532109547"
     },
     {
       "name": "Cloudways",
       "category": "deals",
-      "stack": ["wordpress", "php", "laravel", "woocommerce", "cloud"],
+      "stack": [
+        "wordpress",
+        "php",
+        "laravel",
+        "woocommerce",
+        "cloud"
+      ],
       "free_offer": "$30 Free Hosting Credit / 3-Day Free Trial (No Credit Card)",
       "storage": "Managed NVMe Cloud",
       "bandwidth": "Pay-as-you-go / Trial",
@@ -47,7 +67,12 @@
     {
       "name": "Namecheap",
       "category": "deals",
-      "stack": ["domain", "dns", "ddns", "student"],
+      "stack": [
+        "domain",
+        "dns",
+        "ddns",
+        "student"
+      ],
       "free_offer": "Free .me Student Domain (nc.me) + $0.98/yr Domains + Free WhoisGuard & DDNS",
       "storage": "Free DNS & Email Forwarding",
       "bandwidth": "Anycast DNS",
@@ -59,7 +84,14 @@
     {
       "name": "Cloudflare Pages",
       "category": "static",
-      "stack": ["html", "react", "nextjs", "astro", "vue", "jamstack"],
+      "stack": [
+        "html",
+        "react",
+        "nextjs",
+        "astro",
+        "vue",
+        "jamstack"
+      ],
       "free_offer": "100% Free Forever (Unlimited Bandwidth, 500 builds/mo)",
       "storage": "20,000 files (25 MB/file)",
       "bandwidth": "Unlimited",
@@ -71,7 +103,13 @@
     {
       "name": "GitHub Pages",
       "category": "static",
-      "stack": ["html", "jekyll", "react", "docs", "homepage"],
+      "stack": [
+        "html",
+        "jekyll",
+        "react",
+        "docs",
+        "homepage"
+      ],
       "free_offer": "100% Free Static & Homepage Hosting (*.github.io)",
       "storage": "1 GB",
       "bandwidth": "100 GB/month",
@@ -83,7 +121,13 @@
     {
       "name": "Vercel",
       "category": "static",
-      "stack": ["nextjs", "react", "nodejs", "serverless", "static"],
+      "stack": [
+        "nextjs",
+        "react",
+        "nodejs",
+        "serverless",
+        "static"
+      ],
       "free_offer": "100% Free Hobby Plan (*.vercel.app + Serverless Functions)",
       "storage": "100 MB bundle",
       "bandwidth": "100 GB/month",
@@ -95,7 +139,13 @@
     {
       "name": "Netlify",
       "category": "static",
-      "stack": ["html", "jamstack", "react", "vue", "serverless"],
+      "stack": [
+        "html",
+        "jamstack",
+        "react",
+        "vue",
+        "serverless"
+      ],
       "free_offer": "100% Free Starter Plan (*.netlify.app, 300 build mins/mo)",
       "storage": "100 GB",
       "bandwidth": "100 GB/month",
@@ -107,7 +157,12 @@
     {
       "name": "Neocities",
       "category": "static",
-      "stack": ["html", "css", "js", "homepage"],
+      "stack": [
+        "html",
+        "css",
+        "js",
+        "homepage"
+      ],
       "free_offer": "100% Free Homepage Hosting (*.neocities.org)",
       "storage": "1 GB",
       "bandwidth": "200 GB/month",
@@ -119,7 +174,12 @@
     {
       "name": "InfinityFree",
       "category": "php",
-      "stack": ["php", "mysql", "wordpress", "cpanel"],
+      "stack": [
+        "php",
+        "mysql",
+        "wordpress",
+        "cpanel"
+      ],
       "free_offer": "100% Free PHP 8 & MySQL Website Hosting (No Ads)",
       "storage": "5 GB SSD",
       "bandwidth": "Unlimited",
@@ -131,7 +191,12 @@
     {
       "name": "AwardSpace",
       "category": "php",
-      "stack": ["php", "mysql", "wordpress", "joomla"],
+      "stack": [
+        "php",
+        "mysql",
+        "wordpress",
+        "joomla"
+      ],
       "free_offer": "100% Free Web Hosting + 3 Free .dx.am Subdomains",
       "storage": "1 GB",
       "bandwidth": "5 GB/month",
@@ -143,7 +208,14 @@
     {
       "name": "HelioHost",
       "category": "php",
-      "stack": ["php", "python", "nodejs", "mysql", "postgresql", "plesk"],
+      "stack": [
+        "php",
+        "python",
+        "nodejs",
+        "mysql",
+        "postgresql",
+        "plesk"
+      ],
       "free_offer": "100% Free Nonprofit Plesk Web Hosting",
       "storage": "1 GB",
       "bandwidth": "Unlimited",
@@ -155,7 +227,16 @@
     {
       "name": "Alwaysdata",
       "category": "php",
-      "stack": ["php", "python", "nodejs", "ruby", "go", "mysql", "postgresql", "ssh"],
+      "stack": [
+        "php",
+        "python",
+        "nodejs",
+        "ruby",
+        "go",
+        "mysql",
+        "postgresql",
+        "ssh"
+      ],
       "free_offer": "100% Free Multi-Language Hosting with SSH & Mailbox",
       "storage": "100 MB",
       "bandwidth": "Unlimited",
@@ -167,7 +248,16 @@
     {
       "name": "Serv00",
       "category": "php",
-      "stack": ["php", "python", "nodejs", "rust", "go", "mysql", "postgresql", "ssh"],
+      "stack": [
+        "php",
+        "python",
+        "nodejs",
+        "rust",
+        "go",
+        "mysql",
+        "postgresql",
+        "ssh"
+      ],
       "free_offer": "100% Free 3 GB SSD Hosting with FreeBSD SSH Access",
       "storage": "3 GB SSD",
       "bandwidth": "Unlimited",
@@ -179,7 +269,13 @@
     {
       "name": "Oracle Cloud Free Tier",
       "category": "cloud",
-      "stack": ["vps", "linux", "docker", "arm", "ssh"],
+      "stack": [
+        "vps",
+        "linux",
+        "docker",
+        "arm",
+        "ssh"
+      ],
       "free_offer": "Always Free 4 ARM Ampere vCPU + 24 GB RAM + 200 GB SSD",
       "storage": "200 GB Block SSD",
       "bandwidth": "10 TB/month",
@@ -191,7 +287,13 @@
     {
       "name": "Hugging Face Spaces",
       "category": "cloud",
-      "stack": ["docker", "python", "nodejs", "gradio", "streamlit"],
+      "stack": [
+        "docker",
+        "python",
+        "nodejs",
+        "gradio",
+        "streamlit"
+      ],
       "free_offer": "100% Free 2 vCPU + 16 GB RAM Docker Containers",
       "storage": "50 GB Ephemeral",
       "bandwidth": "Unlimited Fair Use",
@@ -203,7 +305,12 @@
     {
       "name": "is-a.dev",
       "category": "domains",
-      "stack": ["domain", "subdomain", "github-pr", "dns"],
+      "stack": [
+        "domain",
+        "subdomain",
+        "github-pr",
+        "dns"
+      ],
       "free_offer": "Free *.is-a.dev Developer Subdomain via GitHub PR",
       "storage": "A, AAAA, CNAME, MX, TXT",
       "bandwidth": "Cloudflare DNS",
@@ -215,7 +322,12 @@
     {
       "name": "js.org",
       "category": "domains",
-      "stack": ["domain", "subdomain", "javascript", "github-pr"],
+      "stack": [
+        "domain",
+        "subdomain",
+        "javascript",
+        "github-pr"
+      ],
       "free_offer": "Free *.js.org Subdomain for JavaScript Projects",
       "storage": "CNAME DNS",
       "bandwidth": "Cloudflare DNS",
@@ -227,7 +339,12 @@
     {
       "name": "EU.org",
       "category": "domains",
-      "stack": ["domain", "tld", "cloudflare", "ns"],
+      "stack": [
+        "domain",
+        "tld",
+        "cloudflare",
+        "ns"
+      ],
       "free_offer": "Free *.eu.org Domain Name with Full NS Delegation (since 1996)",
       "storage": "Full NS Delegation (Mozilla PSL)",
       "bandwidth": "Bring Your Own DNS (Cloudflare)",
@@ -239,7 +356,12 @@
     {
       "name": "DigitalPlat FreeDomain",
       "category": "domains",
-      "stack": ["domain", "tld", "cloudflare", "ns"],
+      "stack": [
+        "domain",
+        "tld",
+        "cloudflare",
+        "ns"
+      ],
       "free_offer": "Free .dpdns.org, .qzz.io, .us.kg & .xx.kg Domains",
       "storage": "NS, A, AAAA, CNAME, TXT",
       "bandwidth": "Supports Cloudflare NS",
@@ -251,7 +373,11 @@
     {
       "name": "Open Domains",
       "category": "domains",
-      "stack": ["domain", "subdomain", "github-pr"],
+      "stack": [
+        "domain",
+        "subdomain",
+        "github-pr"
+      ],
       "free_offer": "Free .is-cool.dev, .is-a-fullstack.dev, .is-local.org, .is-not-a.dev",
       "storage": "A, AAAA, CNAME, TXT, NS",
       "bandwidth": "Cloudflare DNS",
@@ -263,7 +389,12 @@
     {
       "name": "DuckDNS",
       "category": "domains",
-      "stack": ["domain", "ddns", "ipv6", "letsencrypt"],
+      "stack": [
+        "domain",
+        "ddns",
+        "ipv6",
+        "letsencrypt"
+      ],
       "free_offer": "5 Free *.duckdns.org Dynamic DNS Subdomains Forever",
       "storage": "A, AAAA, TXT (ACME DNS-01)",
       "bandwidth": "AWS Hosted DDNS",

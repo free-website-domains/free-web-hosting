@@ -24,7 +24,7 @@ Static edge platforms are the fastest way to **host free sites** and set up **fr
 | [**Neocities**](https://neocities.org/) | **200 GB / month** | **1 GB Storage** | Yes (Paid or Cloudflare) | Yes | `*.neocities.org` |
 | [**Netlify**](https://www.netlify.com/) | 100 GB / month | 100 GB Asset Storage | Automatic SSL | Yes | `*.netlify.app` |
 | [**Vercel**](https://vercel.com/) | 100 GB / month | 100 MB bundle | Automatic SSL | Hobby / Non-commercial | `*.vercel.app` |
-| [**DigitalOcean App Platform**](https://www.digitalocean.com/) | 1 GiB / site (3 sites free) | Git Auto-Deploy | Automatic SSL | Yes | `*.ondigitalocean.app` |
+| [**DigitalOcean App Platform**](https://m.do.co/c/860532109547) | 1 GiB / site (3 sites free) | Git Auto-Deploy | Automatic SSL | Yes | `*.ondigitalocean.app` |
 | [**Render Static Sites**](https://render.com/) | 100 GB / month | Unlimited static files | Automatic SSL | Yes | `*.onrender.com` |
 | [**GitLab Pages**](https://docs.gitlab.com/ee/user/project/pages/) | Unlimited (Fair use) | 10 GB repo limit | Automatic SSL | Yes | `*.gitlab.io` |
 | [**Surge.sh**](https://surge.sh/) | Fair use CDN | Unlimited projects | CNAME Support | Yes | `*.surge.sh` |
@@ -72,7 +72,7 @@ Not every project needs Git, Node.js, or CI/CD pipelines:
   cd ./build
   surge
   ```
-- **DigitalOcean App Platform:** Allows hosting **up to 3 static sites completely free forever**, with an instant upgrade path using the [**$200 DigitalOcean Free Credit**](https://www.digitalocean.com/) whenever you add a backend API or database.
+- **DigitalOcean App Platform:** Allows hosting **up to 3 static sites completely free forever**, with an instant upgrade path using the [**$200 DigitalOcean Free Credit**](https://m.do.co/c/860532109547) whenever you add a backend API or database.
 
 ---
 

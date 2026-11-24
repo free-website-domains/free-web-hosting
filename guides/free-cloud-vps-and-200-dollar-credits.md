@@ -36,7 +36,7 @@ Enterprise cloud consoles like AWS, GCP, and Oracle have steep learning curves a
 
 | Provider | Free Credit / Offer | What You Can Run for Free | Why Developers Choose It | Claim Offer |
 | :--- | :--- | :--- | :--- | :---: |
-| **DigitalOcean** | **$200 Free Credit** (60 days) + **3 Static Sites Free Forever** | NVMe Droplets (Ubuntu/Docker), Managed Kubernetes, Managed Postgres/MySQL, Spaces CDN | Simplest cloud UI, predictable flat-rate VPS ($4 to $6/mo after credit), 1-click Marketplace apps | [**Claim $200 Free Credit**](https://www.digitalocean.com/) |
+| **DigitalOcean** | **$200 Free Credit** (60 days) + **3 Static Sites Free Forever** | NVMe Droplets (Ubuntu/Docker), Managed Kubernetes, Managed Postgres/MySQL, Spaces CDN | Simplest cloud UI, predictable flat-rate VPS ($4 to $6/mo after credit), 1-click Marketplace apps | [**Claim $200 Free Credit**](https://m.do.co/c/860532109547) |
 | **Cloudways** | **$30 Free Hosting Credit / 3-Day Trial** *(No Credit Card Required)* | Managed WordPress, WooCommerce, Laravel, PHP 8.3 & Magento on DO/AWS/GCP | Zero sysadmin work: automated backups, Object Cache Pro, staging clones & 24/7 live chat | [**Start Free Cloud Trial**](https://www.cloudways.com/) |
 
 ---

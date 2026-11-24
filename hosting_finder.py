@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 from pathlib import Path
 from typing import Any, Dict, List
 
@@ -72,10 +73,13 @@ def update_affiliate_links(pairs: List[str]) -> None:
         for p in data.get("providers", []):
             if p.get("name", "").lower() == key:
                 p["url"] = new_url
+        pattern = re.compile(re.escape(old_url) + r'(?=["\)\s<]|$)')
         for file_path in SYNC_FILES:
             if file_path.exists() and old_url and old_url != new_url:
                 text = file_path.read_text(encoding="utf-8")
-                file_path.write_text(text.replace(old_url, new_url), encoding="utf-8")
+                updated = pattern.sub(new_url, text)
+                if updated != text:
+                    file_path.write_text(updated, encoding="utf-8")
         print(f"[OK] Updated {key}: {old_url} -> {new_url}")
 
     with PROVIDERS_PATH.open("w", encoding="utf-8") as f:
