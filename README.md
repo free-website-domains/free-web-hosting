@@ -93,7 +93,7 @@ Static edge platforms distribute HTML, CSS, JavaScript, React, Vue, Next.js, Ast
 | [**Codeberg Pages**](https://codeberg.page/) | Fair use | FOSS Git repo limit (Gitea-based) | `*.codeberg.page` | Auto SSL • FOSS Only |
 | [**SourceForge**](https://sourceforge.net/) | Unlimited FOSS | SFTP/SCP upload • PHP & static web | `*.sourceforge.io` | Custom Domain • FOSS Only |
 | [**Read the Docs**](https://readthedocs.org/) | Unlimited Docs | Sphinx / MkDocs auto-build + PDF | `*.readthedocs.io` | Custom Domain • Docs Only |
-| [**Sobolak Hosting**](https://sobolak.org) | No published figure | 1 site • 5 GB storage • File or folder upload • Plain HTML only | `*.sobolak.site` | HTTPS • Paid for custom domain |
+| [**Sobolak Hosting**](https://sobolak.org) | No published figure | 1 site • 5 GB storage • File or folder upload • Plain HTML only | `*.sobolak.site` | HTTPS • Paid for WordPress and custom domain |
 | [**Tilda Free**](https://tilda.cc/) | Unlimited visits | 1 site • 50 pages • 50 MB visual builder | `*.tilda.ws` | Paid for custom domain |
 | [**Bubble Free**](https://bubble.io/) | Dev traffic | Visual no-code web app builder | `*.bubbleapps.io` | Dev mode only |
 
