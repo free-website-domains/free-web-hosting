@@ -172,6 +172,22 @@
       "url": "https://neocities.org/"
     },
     {
+      "name": "Sobolak Hosting",
+      "category": "static",
+      "stack": [
+        "html",
+        "css",
+        "homepage"
+      ],
+      "free_offer": "Free hosting for plain HTML websites (*.sobolak.site)",
+      "storage": "5 GB",
+      "bandwidth": "No published figure",
+      "custom_domain": false,
+      "free_ssl": true,
+      "ads": false,
+      "url": "https://sobolak.org/"
+    },
+    {
       "name": "InfinityFree",
       "category": "php",
       "stack": [
